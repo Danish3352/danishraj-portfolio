@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danish Raj D — Software Engineer & AI Enthusiast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,400&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">DR<span class="logo-dot">.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#why-me" class="nav-link">Why Me</a>
+        <a href="#contact" class="nav-link nav-link--cta">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-grid-overlay"></div>
+        <div class="hero-blob hero-blob-1"></div>
+        <div class="hero-blob hero-blob-2"></div>
+        <div class="hero-blob hero-blob-3"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Open to Opportunities · Chennai, India</span>
+        </div>
+        <h1 class="hero-name">
+          <span class="name-first">Danish</span>
+          <span class="name-last">Raj D</span>
+        </h1>
+        <div class="hero-role">
+          <span class="role-prefix">I'm a </span>
+          <span class="typing-wrap">
+            <span id="typingText" class="typing-text"></span>
+            <span class="typing-cursor">|</span>
+          </span>
+        </div>
+        <p class="hero-tagline">
+          "Building intelligent and scalable solutions<br class="br-desktop" /> for real-world and enterprise challenges"
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn--primary">
+            <i class="fas fa-rocket"></i> View Projects
+          </a>
+          <a href="mailto:danishraj2005@gmail.com" class="btn btn--outline">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="mailto:danishraj2005@gmail.com" class="social-pill" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="https://linkedin.com/in/danish-raj-d-6ba5b6295" target="_blank" class="social-pill" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="tel:8056787032" class="social-pill" aria-label="Phone">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-card-float">
+        <div class="float-card fc-1">
+          <i class="fas fa-brain"></i>
+          <span>AI / ML</span>
+        </div>
+        <div class="float-card fc-2">
+          <i class="fas fa-database"></i>
+          <span>Data Analytics</span>
+        </div>
+        <div class="float-card fc-3">
+          <i class="fas fa-building"></i>
+          <span>Enterprise Systems</span>
+        </div>
+        <div class="float-card fc-4">
+          <i class="fas fa-code"></i>
+          <span>Full-Stack Dev</span>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <i class="fas fa-arrow-down"></i>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ABOUT
+    ═══════════════════════════════════════════ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual" data-reveal="left">
+            <div class="about-avatar-wrap">
+              <div class="avatar-initials">DR</div>
+              <div class="avatar-ring"></div>
+              <div class="avatar-ring avatar-ring--2"></div>
+            </div>
+            <div class="about-stat-grid">
+              <div class="about-stat">
+                <span class="stat-num">8.61</span>
+                <span class="stat-lbl">GPA</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-num">2+</span>
+                <span class="stat-lbl">Internships</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-num">5+</span>
+                <span class="stat-lbl">Certifications</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-num">2</span>
+                <span class="stat-lbl">AI Projects</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-text" data-reveal="right">
+            <div class="section-eyebrow">About Me</div>
+            <h2 class="section-title">Bridging <em>Business Logic</em> with Intelligent Technology</h2>
+            <p>I'm a Computer Science undergraduate passionate about designing systems that go beyond code — systems that solve real operational problems. My work sits at the intersection of <strong>AI, data, and enterprise thinking</strong>.</p>
+            <p>I'm drawn to platforms like <strong>SAP</strong> because they represent the gold standard of business-technology integration. From ERP workflows to real-time analytics, I want to build and optimize systems that drive measurable enterprise impact.</p>
+            <p>Whether it's a computer vision pipeline for accessibility or an AI analytics suite for decision-makers, I bring structured thinking, rapid adaptability, and a genuine curiosity for complex challenges.</p>
+            <div class="about-tags">
+              <span class="tag">Enterprise Mindset</span>
+              <span class="tag">Data-Driven Decisions</span>
+              <span class="tag">SAP Ecosystem Interest</span>
+              <span class="tag">Scalable Architecture</span>
+              <span class="tag">Problem Solver</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         EDUCATION
+    ═══════════════════════════════════════════ -->
+    <section class="section education" id="education">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-eyebrow">Education</div>
+          <h2 class="section-title">Academic <em>Foundation</em></h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-track"></div>
+
+          <div class="timeline-item" data-reveal="left">
+            <div class="timeline-dot">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="tc-header">
+                <div>
+                  <h3 class="tc-title">Bachelor of Engineering – Computer Science</h3>
+                  <p class="tc-org">Sri Sairam Engineering College, Chennai</p>
+                </div>
+                <div class="tc-badge gpa-badge">
+                  <i class="fas fa-star"></i> GPA: 8.61
+                </div>
+              </div>
+              <div class="tc-meta">
+                <span><i class="fas fa-calendar"></i> 2023 – Present</span>
+                <span><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu</span>
+              </div>
+              <p class="tc-desc">Core coursework spanning Data Structures, Algorithms, Database Management, Computer Networks, AI/ML, Software Engineering, and Operating Systems. Active participant in technical clubs and innovation challenges.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item timeline-item--right" data-reveal="right">
+            <div class="timeline-dot">
+              <i class="fas fa-school"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="tc-header">
+                <div>
+                  <h3 class="tc-title">Higher Secondary Education (XII)</h3>
+                  <p class="tc-org">Alphonsa Matriculation Higher Secondary School, Nagercoil</p>
+                </div>
+              </div>
+              <div class="tc-meta">
+                <span><i class="fas fa-map-marker-alt"></i> Nagercoil, Tamil Nadu</span>
+              </div>
+              <p class="tc-desc">Science stream with Computer Science elective. Built early foundation in programming and analytical thinking, establishing the academic groundwork for engineering studies.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         EXPERIENCE
+    ═══════════════════════════════════════════ -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-eyebrow">Experience</div>
+          <h2 class="section-title">Professional <em>Journey</em></h2>
+        </div>
+        <div class="exp-grid">
+
+          <div class="exp-card" data-reveal="up" data-delay="0">
+            <div class="exp-card-header">
+              <div class="exp-icon-wrap">
+                <i class="fas fa-network-wired"></i>
+              </div>
+              <div class="exp-header-text">
+                <h3>Networking Intern</h3>
+                <p class="exp-org">Cisco Networking Academy</p>
+                <span class="exp-period">Jun 2025 – Jul 2025</span>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Designed enterprise-grade network topology and packet flow diagrams translating business architecture requirements into scalable technical designs</li>
+              <li>Implemented and analysed routing protocols (OSPF, RIP) to model enterprise network scenarios</li>
+              <li>Conducted bandwidth analysis and fault simulation — skills directly applicable to SAP landscape reliability and performance tuning</li>
+              <li>Produced structured documentation aligned with IT governance standards</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Network Design</span><span>Routing Protocols</span><span>System Optimization</span><span>Documentation</span>
+            </div>
+          </div>
+
+          <div class="exp-card" data-reveal="up" data-delay="150">
+            <div class="exp-card-header">
+              <div class="exp-icon-wrap exp-icon-wrap--green">
+                <i class="fas fa-seedling"></i>
+              </div>
+              <div class="exp-header-text">
+                <h3>Rural Technology Intern</h3>
+                <p class="exp-org">AICTE · Sairam Techno Incubation</p>
+                <span class="exp-period">2024</span>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Conducted structured rural surveys and collected socio-economic datasets — mirroring SAP's approach to requirements gathering and process analysis</li>
+              <li>Converted raw field observations into structured analytical reports, demonstrating data-to-insight pipeline thinking</li>
+              <li>Developed strong stakeholder communication skills by working directly with non-technical community members</li>
+              <li>Presented data-backed findings to programme leaders, bridging technical insights and non-technical audiences</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Data Collection</span><span>Field Research</span><span>Stakeholder Communication</span><span>Analysis</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         PROJECTS
+    ═══════════════════════════════════════════ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-eyebrow">Projects</div>
+          <h2 class="section-title">Impactful <em>Solutions Built</em></h2>
+          <p class="section-sub">Each project addresses a real-world problem with enterprise-grade thinking.</p>
+        </div>
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card" data-reveal="up" data-delay="0">
+            <div class="project-card-inner">
+              <div class="project-front">
+                <div class="project-icon-wrap">
+                  <i class="fas fa-hands-asl-interpreting"></i>
+                </div>
+                <div class="project-badge">Computer Vision · NLP</div>
+                <h3>ISL Interpretation System</h3>
+                <p class="project-brief">Real-time Indian Sign Language translator making communication universally accessible.</p>
+                <div class="project-tech-mini">
+                  <span>Python</span><span>CNN</span><span>XGBoost</span><span>OpenCV</span>
+                </div>
+                <div class="project-hover-hint">
+                  <i class="fas fa-arrow-right"></i> Hover for details
+                </div>
+              </div>
+              <div class="project-back">
+                <div class="pb-section">
+                  <h4><i class="fas fa-exclamation-circle"></i> Problem</h4>
+                  <p>Communication barrier between 18M+ hearing-impaired Indians and the general population due to lack of real-time, accessible ISL interpretation tools.</p>
+                </div>
+                <div class="pb-section">
+                  <h4><i class="fas fa-lightbulb"></i> Solution</h4>
+                  <p>Built a web-based CNN + XGBoost pipeline trained on 50,000+ gesture frames for real-time gesture-to-text/speech translation accessible via browser.</p>
+                </div>
+                <div class="pb-section">
+                  <h4><i class="fas fa-bolt"></i> Impact</h4>
+                  <p>Architecture extensible to enterprise HR accessibility modules and SAP HCM compliance integrations. Demonstrates scalable AI deployment thinking.</p>
+                </div>
+                <div class="pb-tech">
+                  <span>Python</span><span>CNN</span><span>XGBoost</span><span>OpenCV</span><span>NLP</span><span>JavaScript</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-reveal="up" data-delay="150">
+            <div class="project-card-inner">
+              <div class="project-front">
+                <div class="project-icon-wrap project-icon-wrap--gold">
+                  <i class="fas fa-chart-bar"></i>
+                </div>
+                <div class="project-badge project-badge--gold">Analytics · Decision Intelligence</div>
+                <h3>Survey-AI Suite</h3>
+                <p class="project-brief">AI-powered survey analytics platform with real-time dashboards for enterprise decision-making.</p>
+                <div class="project-tech-mini">
+                  <span>Python</span><span>NLP</span><span>SQL</span><span>JavaScript</span>
+                </div>
+                <div class="project-hover-hint">
+                  <i class="fas fa-arrow-right"></i> Hover for details
+                </div>
+              </div>
+              <div class="project-back">
+                <div class="pb-section">
+                  <h4><i class="fas fa-exclamation-circle"></i> Problem</h4>
+                  <p>Organisations lose actionable intelligence in raw survey data due to manual processing bottlenecks and siloed insight generation workflows.</p>
+                </div>
+                <div class="pb-section">
+                  <h4><i class="fas fa-lightbulb"></i> Solution</h4>
+                  <p>Developed an AI pipeline that auto-processes survey responses through NLP sentiment analysis, aggregates patterns, and surfaces insights on live interactive dashboards.</p>
+                </div>
+                <div class="pb-section">
+                  <h4><i class="fas fa-bolt"></i> Impact</h4>
+                  <p>Dashboard UX mirrors SAP Fiori principles. Data workflow architecture parallels SAP BW/BI pipelines. Directly relevant to SAP Analytics Cloud and SuccessFactors modules.</p>
+                </div>
+                <div class="pb-tech">
+                  <span>Python</span><span>NLP</span><span>SQL</span><span>JavaScript</span><span>Data Viz</span><span>REST API</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SKILLS
+    ═══════════════════════════════════════════ -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-eyebrow">Skills</div>
+          <h2 class="section-title">Technical <em>Capabilities</em></h2>
+        </div>
+        <div class="skills-grid">
+
+          <div class="skill-group" data-reveal="up" data-delay="0">
+            <div class="sg-header">
+              <div class="sg-icon"><i class="fas fa-code"></i></div>
+              <h3>Programming</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <span class="sb-label"><i class="fab fa-python"></i> Python</span>
+                <div class="sb-track"><div class="sb-fill" data-width="88"></div></div>
+                <span class="sb-pct">88%</span>
+              </div>
+              <div class="skill-bar-item">
+                <span class="sb-label"><i class="fab fa-java"></i> Java</span>
+                <div class="sb-track"><div class="sb-fill" data-width="80"></div></div>
+                <span class="sb-pct">80%</span>
+              </div>
+              <div class="skill-bar-item">
+                <span class="sb-label"><i class="fas fa-c"></i> C Language</span>
+                <div class="sb-track"><div class="sb-fill" data-width="75"></div></div>
+                <span class="sb-pct">75%</span>
+              </div>
+              <div class="skill-bar-item">
+                <span class="sb-label"><i class="fas fa-database"></i> SQL</span>
+                <div class="sb-track"><div class="sb-fill" data-width="82"></div></div>
+                <span class="sb-pct">82%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group" data-reveal="up" data-delay="100">
+            <div class="sg-header">
+              <div class="sg-icon sg-icon--blue"><i class="fab fa-html5"></i></div>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <span class="sb-label"><i class="fab fa-html5"></i> HTML5</span>
+                <div class="sb-track"><div class="sb-fill" data-width="85"></div></div>
+                <span class="sb-pct">85%</span>
+              </div>
+              <div class="skill-bar-item">
+                <span class="sb-label"><i class="fab fa-css3-alt"></i> CSS3</span>
+                <div class="sb-track"><div class="sb-fill" data-width="80"></div></div>
+                <span class="sb-pct">80%</span>
+              </div>
+              <div class="skill-bar-item">
+                <span class="sb-label"><i class="fab fa-js"></i> JavaScript</span>
+                <div class="sb-track"><div class="sb-fill" data-width="78"></div></div>
+                <span class="sb-pct">78%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group" data-reveal="up" data-delay="200">
+            <div class="sg-header">
+              <div class="sg-icon sg-icon--purple"><i class="fas fa-brain"></i></div>
+              <h3>AI / ML & Data</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <span class="sb-label"><i class="fas fa-eye"></i> CNN / Computer Vision</span>
+                <div class="sb-track"><div class="sb-fill" data-width="80"></div></div>
+                <span class="sb-pct">80%</span>
+              </div>
+              <div class="skill-bar-item">
+                <span class="sb-label"><i class="fas fa-language"></i> NLP</span>
+                <div class="sb-track"><div class="sb-fill" data-width="75"></div></div>
+                <span class="sb-pct">75%</span>
+              </div>
+              <div class="skill-bar-item">
+                <span class="sb-label"><i class="fas fa-chart-line"></i> Data Analysis</span>
+                <div class="sb-track"><div class="sb-fill" data-width="83"></div></div>
+                <span class="sb-pct">83%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group" data-reveal="up" data-delay="300">
+            <div class="sg-header">
+              <div class="sg-icon sg-icon--green"><i class="fas fa-tools"></i></div>
+              <h3>Tools & Enterprise</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="chip"><i class="fab fa-git-alt"></i> Git</span>
+              <span class="chip"><i class="fas fa-robot"></i> UiPath RPA</span>
+              <span class="chip"><i class="fas fa-microchip"></i> IoT Systems</span>
+              <span class="chip chip--highlight"><i class="fas fa-building"></i> Enterprise Systems</span>
+              <span class="chip chip--highlight"><i class="fas fa-project-diagram"></i> Data Workflows</span>
+              <span class="chip chip--highlight"><i class="fas fa-cogs"></i> ERP Concepts</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ACTIVITIES & CERTIFICATIONS
+    ═══════════════════════════════════════════ -->
+    <section class="section activities" id="activities">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-eyebrow">Activities & Certifications</div>
+          <h2 class="section-title">Growth Beyond <em>the Classroom</em></h2>
+        </div>
+        <div class="act-cert-grid">
+          <div class="activities-col" data-reveal="left">
+            <h3 class="col-title"><i class="fas fa-users"></i> Activities</h3>
+            <div class="activity-card">
+              <div class="ac-icon ac-icon--blue"><i class="fas fa-laptop-code"></i></div>
+              <div class="ac-body">
+                <h4>Code Club — Member & Organiser</h4>
+                <p>Organised technical workshops and coding events, mentored peers, and led collaborative hackathon teams. Developed leadership and project coordination skills in a technical environment.</p>
+                <div class="ac-tags">
+                  <span>Leadership</span><span>Workshops</span><span>Mentoring</span><span>Hackathons</span>
+                </div>
+              </div>
+            </div>
+            <div class="activity-card">
+              <div class="ac-icon ac-icon--green"><i class="fas fa-hand-holding-heart"></i></div>
+              <div class="ac-body">
+                <h4>NSS — National Service Scheme Volunteer</h4>
+                <p>Participated in social welfare campaigns, blood donation drives, and rural community outreach. Demonstrates commitment to social responsibility and cross-cultural communication.</p>
+                <div class="ac-tags">
+                  <span>Social Responsibility</span><span>Community</span><span>Leadership</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="certs-col" data-reveal="right">
+            <h3 class="col-title"><i class="fas fa-certificate"></i> Certifications</h3>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-icon"><i class="fab fa-python"></i></div>
+                <div><h4>Python for Data Science</h4><p>Data Analysis, Pandas, ML Foundations</p></div>
+                <div class="cert-check"><i class="fas fa-check-circle"></i></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon cert-icon--java"><i class="fab fa-java"></i></div>
+                <div><h4>Programming in Java</h4><p>OOP, Data Structures, Design Patterns</p></div>
+                <div class="cert-check"><i class="fas fa-check-circle"></i></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon cert-icon--orange"><i class="fas fa-robot"></i></div>
+                <div><h4>UIPath Automation Explorer</h4><p>RPA, Business Process Automation</p></div>
+                <div class="cert-check"><i class="fas fa-check-circle"></i></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon cert-icon--teal"><i class="fas fa-microchip"></i></div>
+                <div><h4>Internet of Things (IoT)</h4><p>Sensors, Connected Systems, Edge Computing</p></div>
+                <div class="cert-check"><i class="fas fa-check-circle"></i></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon cert-icon--purple"><i class="fas fa-comments"></i></div>
+                <div><h4>Communication Skills Training</h4><p>Professional Communication, Presentation</p></div>
+                <div class="cert-check"><i class="fas fa-check-circle"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         WHY ME
+    ═══════════════════════════════════════════ -->
+    <section class="section why-me" id="why-me">
+      <div class="why-me-bg">
+        <div class="wm-blob wm-blob-1"></div>
+        <div class="wm-blob wm-blob-2"></div>
+      </div>
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-eyebrow section-eyebrow--light">Why Choose Me</div>
+          <h2 class="section-title section-title--light">Why Danish Raj for <em>Enterprise Roles</em></h2>
+          <p class="section-sub section-sub--light">The qualities that make me the right fit for technology-driven business environments.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card" data-reveal="up" data-delay="0">
+            <div class="wc-number">01</div>
+            <div class="wc-icon"><i class="fas fa-puzzle-piece"></i></div>
+            <h3>Structured Problem-Solving</h3>
+            <p>From real-time AI pipelines to network infrastructure design, I approach every challenge with a clear framework: define the problem, map the constraints, prototype, and iterate. Enterprise-grade thinking from day one.</p>
+          </div>
+          <div class="why-card" data-reveal="up" data-delay="100">
+            <div class="wc-number">02</div>
+            <div class="wc-icon"><i class="fas fa-industry"></i></div>
+            <h3>Real-World Project Impact</h3>
+            <p>Both my flagship projects solve genuine problems — ISL accessibility and organisational analytics — with architectures intentionally designed to be enterprise-extensible, not just academic exercises.</p>
+          </div>
+          <div class="why-card" data-reveal="up" data-delay="200">
+            <div class="wc-number">03</div>
+            <div class="wc-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Data-Driven Thinking</h3>
+            <p>I don't make assumptions — I build analysis pipelines. From survey data processing to ML model evaluation, I believe every business decision should be traceable back to clean, well-processed data.</p>
+          </div>
+          <div class="why-card" data-reveal="up" data-delay="300">
+            <div class="wc-number">04</div>
+            <div class="wc-icon"><i class="fas fa-bolt"></i></div>
+            <h3>Rapid Learning & Adaptability</h3>
+            <p>Internships across networking, rural tech, and AI demonstrate I thrive in diverse environments. I absorb new frameworks, tools, and domain knowledge fast — and I deliver value while still learning.</p>
+          </div>
+        </div>
+        <div class="why-quote" data-reveal="up">
+          <blockquote>
+            "I don't just want to write code — I want to engineer solutions that transform how enterprises operate. That's the vision I'm bringing to every role I take."
+          </blockquote>
+          <cite>— Danish Raj D</cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CONTACT
+    ═══════════════════════════════════════════ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div class="section-eyebrow">Contact</div>
+          <h2 class="section-title">Let's <em>Build Something</em></h2>
+          <p class="section-sub">Open to full-time roles, SAP training programmes, and meaningful conversations about enterprise technology.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info" data-reveal="left">
+            <a href="mailto:danishraj2005@gmail.com" class="contact-card">
+              <div class="cc-icon"><i class="fas fa-envelope"></i></div>
+              <div class="cc-text">
+                <span class="cc-label">Email</span>
+                <span class="cc-value">danishraj2005@gmail.com</span>
+              </div>
+              <i class="fas fa-arrow-right cc-arrow"></i>
+            </a>
+            <a href="https://linkedin.com/in/danish-raj-d-6ba5b6295" target="_blank" class="contact-card">
+              <div class="cc-icon cc-icon--blue"><i class="fab fa-linkedin-in"></i></div>
+              <div class="cc-text">
+                <span class="cc-label">LinkedIn</span>
+                <span class="cc-value">danish-raj-d-6ba5b6295</span>
+              </div>
+              <i class="fas fa-arrow-right cc-arrow"></i>
+            </a>
+            <a href="tel:8056787032" class="contact-card">
+              <div class="cc-icon cc-icon--green"><i class="fas fa-phone"></i></div>
+              <div class="cc-text">
+                <span class="cc-label">Phone</span>
+                <span class="cc-value">+91 8056787032</span>
+              </div>
+              <i class="fas fa-arrow-right cc-arrow"></i>
+            </a>
+            <div class="contact-card contact-card--static">
+              <div class="cc-icon cc-icon--orange"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="cc-text">
+                <span class="cc-label">Location</span>
+                <span class="cc-value">Chennai, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-cta-panel" data-reveal="right">
+            <div class="cta-panel-inner">
+              <div class="cta-available-badge">
+                <span class="avail-dot"></span>
+                <span>Available for opportunities</span>
+              </div>
+              <h3>Ready to Contribute to Enterprise Innovation</h3>
+              <p>Whether it's a fresh graduate role, an SAP consulting programme, or a technical conversation — I'm ready and eager to engage.</p>
+              <a href="mailto:danishraj2005@gmail.com" class="btn btn--primary btn--full">
+                <i class="fas fa-paper-plane"></i> Send a Message
+              </a>
+              <a href="https://linkedin.com/in/danish-raj-d-6ba5b6295" target="_blank" class="btn btn--outline-dark btn--full">
+                <i class="fab fa-linkedin-in"></i> Connect on LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo">DR<span class="logo-dot">.</span></span>
+        <p>Danish Raj D — Aspiring Software Engineer</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="mailto:danishraj2005@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/danish-raj-d-6ba5b6295" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="tel:8056787032" aria-label="Phone"><i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>© 2025 Danish Raj D · Designed & Built with <i class="fas fa-heart"></i> · Chennai, India</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
